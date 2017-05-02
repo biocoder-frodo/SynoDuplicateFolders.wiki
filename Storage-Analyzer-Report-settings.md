@@ -6,7 +6,7 @@ Because we'll use our tool to control the number of .db files in your synoreport
 
 ![](https://github.com/biocoder-frodo/SynoDuplicateFolders/raw/master/wiki-images/dsm-edit-report-task-general.png)
 
-Enable all the reports that you to be created:
+Enable all the reports that you want to be created:
 ![](https://github.com/biocoder-frodo/SynoDuplicateFolders/raw/master/wiki-images/dsm-edit-report-task-items.png)
 
 For the duplicates report, I use the following settings:

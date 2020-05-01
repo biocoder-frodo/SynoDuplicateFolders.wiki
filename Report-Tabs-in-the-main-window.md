@@ -11,7 +11,7 @@ Click inside the chart area to cycle through the three view types:
 ![](https://github.com/biocoder-frodo/SynoDuplicateFolders/raw/master/wiki-images/synoreport-client-volume-usage-2.png)
 
 ## Share Usage
-![](https://raw.githubusercontent.com/biocoder-frodo/SynoDuplicateFolders/42b54d1b33ccecc28fb2d22489b6607918e680a6/wiki-images/synoreport-client-volume-usage-3.png.png)
+![](https://raw.githubusercontent.com/biocoder-frodo/SynoDuplicateFolders/42b54d1b33ccecc28fb2d22489b6607918e680a6/wiki-images/synoreport-client-volume-usage-3.png)
 
 # Duplicate Candidates
 ![](https://github.com/biocoder-frodo/SynoDuplicateFolders/raw/master/wiki-images/synoreport-client.png)
